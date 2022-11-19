@@ -1,1 +1,0 @@
-This is a GitHub Wiki page for React
